@@ -1,9 +1,9 @@
 /* Modern Venti Card (Deckenventilator)
  * Zero-dependency Home Assistant Lovelace Custom Card
- * Version: 1.0.0
+ * Version: 1.0.1
  */
 
-const CARD_VERSION = "1.0.0";
+const CARD_VERSION = "1.0.1";
 
 const COLOR_PRESETS = [
   { id: "red", name: "Rot", hex: "#ef4444" },
