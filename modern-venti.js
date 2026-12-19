@@ -1159,7 +1159,6 @@ class ModernVentiCard extends HTMLElement {
 
               <!-- Dezent zentrierte Beschriftung -->
               <text id="svgStageLabel" x="210" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#7c7a72">Aus · Sommer</text>
-              <text x="210" y="151" text-anchor="middle" font-family="Inter, sans-serif" font-size="9" font-weight="500" fill="#7c7a72">Ø 15 cm × 25 cm · 3-Blatt Holz</text>
             </svg>
           </div>
         </section>
